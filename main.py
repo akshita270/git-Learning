@@ -1,2 +1,2 @@
 print("Git")
-print("This is my second commit.")
+print("hello my name is Akshita")
