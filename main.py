@@ -1,2 +1,1 @@
-print("Git")
-print("hello my name is Akshita")
+print("hello world, i am thankful")
